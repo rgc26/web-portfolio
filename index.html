@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romark Cacho | IT Instructor & Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Romark Cacho, an IT Instructor and Web/Mobile Development Professional with 6+ years of experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Particles Canvas -->
+    <canvas id="particles-js"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">RM<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="glitch" data-text="Romark Cacho">Romark Cacho</h1>
+                <h2 class="subtitle">IT Instructor & <span class="txt-type" data-wait="3000"
+                        data-words='["Web Developer", "Mobile Developer", "Tech Coach"]'></span></h2>
+                <p class="summary">Professional with 6+ years of experience in shaping the next generation of tech
+                    talent and building robust web/mobile solutions.</p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#projects" class="btn btn-outline">View Work</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper glass">
+                    <img src="profile.jpg" alt="Romark Cacho">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-card glass">
+                    <h3>Education</h3>
+                    <div class="timeline-item">
+                        <span class="year">2018</span>
+                        <h4>BS Information Technology</h4>
+                        <p>AMA Computer College Caloocan Campus</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">Postgrad</span>
+                        <h4>Master of Information Technology</h4>
+                        <p>Technological Institute of the Philippines - MANILA</p>
+                    </div>
+                </div>
+                <div class="about-text glass">
+                    <p>I am an Information Technology educator and web/mobile development professional. Currently
+                        serving as an IT Instructor at Global Reciprocal Colleges and STI, I balance my passion for
+                        teaching with active leadership in web and IT development projects.</p>
+                    <p>My goal is to bridge the gap between academic theory and industry practice, empowering students
+                        while delivering innovative digital solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <!-- STI -->
+                <div class="timeline-block left">
+                    <div class="marker"></div>
+                    <div class="timeline-content glass">
+                        <h3>IT Instructor (Part-time)</h3>
+                        <span class="company">STI</span>
+                        <span class="date">Aug 2025 – Present</span>
+                        <p>Teaching cutting-edge IT subjects at the Caloocan campus.</p>
+                    </div>
+                </div>
+                <!-- GRC -->
+                <div class="timeline-block right">
+                    <div class="marker"></div>
+                    <div class="timeline-content glass">
+                        <h3>IT Instructor</h3>
+                        <span class="company">Global Reciprocal Colleges</span>
+                        <span class="date">Jan 2024 – Present</span>
+                        <p>Specializing in Mobile Computing (Flutter/React Native), OOP, Python, InfoSec, and Web
+                            Systems.</p>
+                    </div>
+                </div>
+                <!-- Miyens -->
+                <div class="timeline-block left">
+                    <div class="marker"></div>
+                    <div class="timeline-content glass">
+                        <h3>Web & IT Development Lead</h3>
+                        <span class="company">Miyens</span>
+                        <span class="date">Jan 2018 – Present</span>
+                        <p>Leading web initiatives, custom WordPress/WooCommerce development, and managing IT
+                            infrastructure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile</h3>
+                    <div class="tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">React Native</span>
+                        <span class="tag">Mobile Computing</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-globe"></i> Web</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5/CSS3</span>
+                        <span class="tag">WordPress</span>
+                        <span class="tag">WooCommerce</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Dart</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-network-wired"></i> Infrastructure</h3>
+                    <div class="tags">
+                        <span class="tag">Cloud Platforms</span>
+                        <span class="tag">InfoSec</span>
+                        <span class="tag">Web Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>A complete e-commerce solution built with WordPress and WooCommerce integration for
+                            high-volume transactions.</p>
+                        <div class="tags small">
+                            <span class="tag">WordPress</span>
+                            <span class="tag">WooCommerce</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>SMS Marketing Tool</h3>
+                        <p>Specialized tool for automated SMS marketing campaigns and client engagement.</p>
+                        <div class="tags small">
+                            <span class="tag">Marketing</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>AI Content Tools</h3>
+                        <p>Leveraging generative AI to automate and optimize content creation workflows.</p>
+                        <div class="tags small">
+                            <span class="tag">AI</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>Learning Platform</h3>
+                        <p>A dedicated LMS developed for educational institutions to manage coursework and students.</p>
+                        <div class="tags small">
+                            <span class="tag">EdTech</span>
+                            <span class="tag">Web</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certs-grid">
+                <div class="cert-card glass">
+                    <div class="cert-icon"><i class="fab fa-google"></i></div>
+                    <h3>Google Certified Educator</h3>
+                    <p>Issued: Oct 2025 | Foundational Generative AI Knowledge</p>
+                </div>
+                <div class="cert-card glass">
+                    <div class="cert-icon"><i class="fas fa-code"></i></div>
+                    <h3>Hour of Code</h3>
+                    <p>AI Ready ASEAN Campaign | Nov 2025</p>
+                </div>
+                <div class="cert-card glass">
+                    <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>FlutterFlow HackFest Lead</h3>
+                    <p>Led team "StatusCode2000" at Impact Challenge | Nov 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer/Contact -->
+    <footer id="contact">
+        <div class="container footer-content">
+            <h2>Let's Build Something Amazing</h2>
+            <p>Open for collaborations, teaching opportunities, and tech consulting.</p>
+            <div class="social-links">
+                <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                <a href="mailto:romark@example.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Romark Cacho. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
