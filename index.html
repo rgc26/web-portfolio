@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RM | IT Instructor & Developer</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-terminal"></i> RM
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home"><span class="text-accent">#</span>home</a></li>
+                <li><a href="#about"><span class="text-accent">#</span>about</a></li>
+                <li><a href="#experience"><span class="text-accent">#</span>experience</a></li>
+                <li><a href="#projects"><span class="text-accent">#</span>projects</a></li>
+                <li><a href="#skills"><span class="text-accent">#</span>skills</a></li>
+                <li><a href="#contact"><span class="text-accent">#</span>contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1>Romark Guiral Cacho <br> <span class="text-accent">IT Instructor & Developer</span></h1>
+                    <p class="subtitle">
+                        Professional with 6+ years of experience in shaping the next generation of tech talent and
+                        building robust web/mobile solutions.
+                    </p>
+                    <a href="#contact" class="btn">Get in Touch !!</a>
+                </div>
+                <div class="hero-image">
+                    <img src="profile.png" alt="Romark Cacho" onerror="this.src='https://via.placeholder.com/300'">
+                    <!-- Floating Icons -->
+                    <i class="fab fa-react tech-icon" title="React"></i>
+                    <i class="fab fa-python tech-icon" title="Python"></i>
+                    <i class="fas fa-database tech-icon" title="Database/SQL"></i> <!-- Generic DB for MySQL -->
+                    <i class="fab fa-js tech-icon" title="JavaScript"></i>
+                    <i class="fab fa-php tech-icon" title="PHP"></i>
+                    <i class="fas fa-code tech-icon" title="Code / Flutter"></i>
+                    <!-- Generic Code for Flutter if specific icon missing -->
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- About Section -->
+
+
+        <!-- Quote -->
+        <div class="quote-box">
+            <p>Control can sometimes be an illusion. But sometimes you need illusion to gain control.</p>
+            <span class="quote-author">- Ey Ay</span>
+        </div>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2 class="section-title">experience</h2>
+            <div class="projects-grid">
+                <!-- STI -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">Aug 2025 – Present</div>
+                        <h3>IT Instructor</h3>
+                        <p class="company-name text-accent">STI College <span
+                                style="font-size: 0.8rem; color: var(--text-primary); opacity: 0.8;">(Part-time)</span>
+                        </p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+                            Information Technology Instructor at Caloocan campus.
+                        </p>
+                    </div>
+                </div>
+                <!-- GRC -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">2024 – Present</div>
+                        <h3>IT Instructor</h3>
+                        <p class="company-name text-accent">Global Reciprocal Colleges</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+                            Teaches Mobile Computing (Flutter, React Native), Web Systems, InfoSec, and OOP (C#).
+                            Focuses on practical applications and industry-relevant skills.
+                        </p>
+                    </div>
+                </div>
+                <!-- Miyens: Consultant -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">2022 – 2024</div>
+                        <h3>IT Consultant</h3>
+                        <p class="company-name text-accent">Miyens</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+                            Led server administration, optimizing performance and security. Project lead for IT
+                            infrastructure and client solutions.
+                        </p>
+                    </div>
+                </div>
+                <!-- STI (Part-time) -> Included based on previous context, even if not fully detailed in last prompt, keeping for completeness or removing if user strictly wanted ONLY the new text. User said "incorporate the details", implies adding to or refining. I will include STI as it was in previous valid state, but prioritize new detail. Actually, the user prompt didn't mention STI in the text block, only GRC and Miyens. I will stick to GRC and Miyens to be safe, or keep STI if it fits. The prompt "incorporate the details of this" suggests this text is the source of truth. I will focus on GRC and Miyens as requested. -->
+                <!-- Miyens: Dev Lead -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">2020 – 2022</div>
+                        <h3>Web & IT Dev Lead</h3>
+                        <p class="company-name text-accent">Miyens</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+                            Developed custom WordPress/WooCommerce websites. Researched plugins and managed user guides.
+                        </p>
+                    </div>
+                </div>
+                <!-- Miyens: Dev/Admin -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">2018 – 2020</div>
+                        <h3>Web Dev | Server Admin</h3>
+                        <p class="company-name text-accent">Miyens</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+                            Managed DNS, hosting, and SAAS installation. Administered websites for optimal performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" style="margin-top: 100px;">
+            <h2 class="section-title">education</h2>
+            <div class="projects-grid">
+
+                <!-- Graduate Studies -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">2025 – Present</div>
+                        <h3>Master in Information Technology</h3>
+                        <p class="company-name text-accent">Technological Institute of the Philippines -Manila</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+
+                        </p>
+                    </div>
+                </div>
+
+                <!-- AWS re/Start -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">Oct 2024 - Dec 2024</div>
+                        <h3>AWS re/Start Program Scholar</h3>
+                        <p class="company-name text-accent">Amazon Web Services (AWS) x Edukasyon.ph</p>
+
+                    </div>
+                </div>
+
+                <!-- Undergrad -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">2014 – 2018</div>
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <p class="company-name text-accent">AMA Computer College Caloocan</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" style="margin-top: 100px;">
+            <h2 class="section-title">project experience
+                <!--<a href="#"
+                    style="font-size: 1rem; margin-left: auto; color: white; text-decoration: none;">View all ~~></a>-->
+            </h2>
+            <div class="projects-grid">
+                <!-- Webryday -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">HTML CSS JS</div>
+                        <h3>Webryday</h3>
+                        <p>E-commerce Website Solution. Dynamic/interactive web pages and intuitive UI.</p>
+                        <div class="project-links">
+                            <a href="https://webryday.com/" class="btn">Live <~></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Collabida -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">Project Management</div>
+                        <h3>Collabida</h3>
+                        <p>Lead Developer. Task assignment, progress monitoring, and technical decision making.</p>
+                        <div class="project-links">
+                            <a href="https://collabida.com/" class="btn">Live <~></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Convertygrow -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">Marketing Solution</div>
+                        <h3>Convertygrow</h3>
+                        <p>Lead Developer. Scalable design, API integration, and CMS media support.</p>
+                        <div class="project-links">
+                            <a href="https://convertygrow.com/" class="btn">Live <~></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sendista -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">SMS Marketing</div>
+                        <h3>Sendista</h3>
+                        <p>Lead Developer. Campaign management, opt-in/out mechanisms, and carrier integration.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live <~></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Jarvy AI -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">AI Tools</div>
+                        <h3>Jarvy AI</h3>
+                        <p>Lead Developer. AI content generation models, personalization, and security.</p>
+                        <div class="project-links">
+                            <a href="https://jarvy.ai/" class="btn">Live <~></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" style="margin-top: 100px;">
+            <h2 class="section-title">events & highlights</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+
+                <div class="carousel-track-container">
+                    <div class="carousel-track">
+                        <!-- DevFest 2025 -->
+                        <div class="project-card carousel-slide" style="max-width: 100%;">
+                            <div class="project-content" style="gap: 20px;">
+                                <div class="event-header">
+                                    <div class="project-tech">Nov 15, 2025</div>
+                                    <h3>Google DevFest Manila 2025</h3>
+                                    <p class="company-name text-accent">Facilitator | Codelabs Sessions</p>
+                                </div>
+                                <div class="event-body"
+                                    style="display: flex; flex-wrap: wrap; gap: 20px; align-items: start; margin-top: 20px;">
+                                    <div class="event-image" style="flex: 1; min-width: 300px;">
+                                        <div class="polaroid-container">
+                                            <a href="devfest-preview.png" target="_blank" class="polaroid-card">
+                                                <img src="devfest-preview.png"
+                                                    alt="Google DevFest Manila 2025 Certificate">
+                                            </a>
+                                            <a href="devfest-group.jpg" target="_blank" class="polaroid-card">
+                                                <img src="devfest-group.jpg"
+                                                    alt="Google DevFest Manila 2025 Group Photo">
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="event-text" style="flex: 1; min-width: 300px;">
+                                        <p style="color: var(--text-primary); line-height: 1.6;">
+                                            Wrapped up a fantastic weekend facilitating at <strong>Google DevFest Manila
+                                                2025</strong> at the Accenture People Hub! 🚀
+                                        </p>
+                                        <p style="margin-top: 15px; color: var(--text-secondary); line-height: 1.6;">
+                                            This was my second time facilitating, and I loved every minute of the
+                                            codelabs sessions. It's a fun experience helping participants troubleshoot
+                                            and learn. A huge highlight was seeing my students dive in and be part of
+                                            this fantastic tech community.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Google I/O Extended 2025 -->
+                        <div class="project-card carousel-slide" style="max-width: 100%;">
+                            <div class="project-content" style="gap: 20px;">
+                                <div class="event-header">
+                                    <div class="project-tech">Jul 26, 2025</div>
+                                    <h3>Google I/O Extended Manila 2025</h3>
+                                    <p class="company-name text-accent">Facilitator | Assisting & Collaborating</p>
+                                </div>
+                                <div class="event-body"
+                                    style="display: flex; flex-wrap: wrap; gap: 20px; align-items: start; margin-top: 20px;">
+                                    <div class="event-image" style="flex: 1; min-width: 300px;">
+                                        <div class="polaroid-container">
+                                            <a href="google-io-extended.jpg" target="_blank" class="polaroid-card">
+                                                <img src="google-io-extended.jpg" alt="Google I/O Extended Manila 2025">
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="event-text" style="flex: 1; min-width: 300px;">
+                                        <p style="color: var(--text-primary); line-height: 1.6;">
+                                            My 1st time being a facilitator! <strong>Google I/O Extended Manila
+                                                2025</strong> held at Accenture People Hub was a mix of community,
+                                            collaboration, and curiosity.
+                                        </p>
+                                        <ul
+                                            style="margin-top: 15px; color: var(--text-secondary); line-height: 1.6; padding-left: 20px; list-style-type: disc;">
+                                            <li>Assisted participants hands-on during workshops and troubleshooting.
+                                            </li>
+                                            <li>Saw firsthand how GCP powers AI Agents and MCP.</li>
+                                            <li>And got some awesome facilitator swags! 👏</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FlutterFlow HackFest 2024 -->
+                        <div class="project-card carousel-slide" style="max-width: 100%;">
+                            <div class="project-content" style="gap: 20px;">
+                                <div class="event-header">
+                                    <div class="project-tech">Nov 2024</div>
+                                    <h3>FlutterFlow PH HackFest 2024</h3>
+                                    <p class="company-name text-accent">Team StatusCode2000 Lead | Impact Challenge</p>
+                                </div>
+                                <div class="event-body"
+                                    style="display: flex; flex-wrap: wrap; gap: 20px; align-items: start; margin-top: 20px;">
+                                    <div class="event-image" style="flex: 1; min-width: 300px;">
+                                        <div class="polaroid-container">
+                                            <a href="hackfest-preview.jpg" target="_blank" class="polaroid-card">
+                                                <img src="hackfest-preview.jpg" alt="FlutterFlow HackFest">
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="event-text" style="flex: 1; min-width: 300px;">
+                                        <p style="color: var(--text-primary); line-height: 1.6;">
+                                            Led my students <strong>Cedrick Jasper Sarabia, Shem de Guzman, Nicolas
+                                                Casilang Nicolas Rafael and Brix Ang</strong> as Team StatusCode2000 at
+                                            the FlutterFlow HackFest: Impact Challenge.
+                                        </p>
+                                        <p style="margin-top: 15px; color: var(--text-secondary); line-height: 1.6;">
+                                            We built the <strong>Ipaglaban Mo App</strong>, a personal legal assistant
+                                            supporting SDG Goal 4: Quality Education. In 24 hours, we created a chatbot
+                                            for legal advice in Filipino and added videos, seminars, and labor law
+                                            updates, making legal knowledge accessible and empowering Filipinos.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" style="margin-top: 100px;">
+            <h2 class="section-title">tech stack</h2>
+            <div class="skills-container">
+                <div class="skill-box">
+                    <h3>Mobile Development</h3>
+                    <p>Flutter Dart React Native Mobile Computing</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Web Development</h3>
+                    <p>HTML5 CSS3 JavaScript React PHP WordPress WooCommerce</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Core & Data</h3>
+                    <p>Python C# (OOP) MySQL Data Structures</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Infrastructure & Security</h3>
+                    <p>Cloud Platforms Server Admin Networking InfoSec Encryption</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About-Me / Contact Section -->
+        <section id="about-me" style="margin-top: 100px; margin-bottom: 100px; position: relative;">
+            <!-- Anchors for Navigation -->
+            <div id="about" style="position: absolute; top: -100px;"></div>
+            <div id="contact" style="position: absolute; top: -100px;"></div>
+
+            <h2 class="section-title">about-me</h2>
+            <div class="about-grid"
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+                <div class="about-text">
+                    <p style="margin-bottom: 30px; font-size: 1.1rem; color: var(--text-secondary);">
+                        As an IT Instructor and Developer, I bridge the gap between academic theory and industry
+                        practice. My goal is to empower students while delivering innovative digital solutions.
+                    </p>
+
+
+                </div>
+                <div class="about-image-container">
+                    <img src="about-me.jpg" alt="Romark Guiral Cacho" class="about-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About-Me / Contact Section -->
+
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 40px;">
+                <div>
+                    <div class="logo"><i class="fas fa-terminal"></i> RM</div>
+                    <p style="color: var(--text-primary); margin-top: 10px;">IT Instructor & Web Developer</p>
+                </div>
+                <div>
+                    <h3 style="color: white; margin-bottom: 15px;">Connect with me</h3>
+                    <div style="color: var(--text-secondary); line-height: 2;">
+                        <a href="https://www.linkedin.com/in/romarkcacho/" target="_blank"
+                            style="display: flex; align-items: center; gap: 10px; color: inherit;">
+                            <i class="fab fa-linkedin" style="font-size: 1.2rem; color: var(--accent);"></i>
+                            linkedin.com/in/romarkcacho
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <p
+                style="margin-top: 30px; color: var(--text-secondary); padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                © Copyright 2026. Made by Me</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox">
+        <span class="close">&times;</span>
+        <img src="" alt="Full screen image">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
